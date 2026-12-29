@@ -1,12 +1,16 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Cover: a grid of coloured tiles with one tile flipping" width="100%" />
+</p>
+
 # PyWordle
  
- This repository contains a simple tkinter implementation of the well-known [NYT wordle](https://www.nytimes.com/games/wordle/index.html) in Python.
- To run the game just download this repository, make sure you have tkinter and numpy in your python packages, and run:
+This repository contains a simple tkinter implementation of the well-known [NYT wordle](https://www.nytimes.com/games/wordle/index.html) in Python.
+To run the game just download this repository, make sure you have tkinter and numpy in your python packages, and run:
  
- `python play.py --lang english`
+`python play.py --lang english`
  
-An example of interface follows:
+An example of the interface follows:
 
 <p align="center"><img src="interface.png" width="270" /></p>
 
-**Note**: only supports english and italian at the state of art
+**Note**: English, Italian and Turkish are supported (`--lang english`, `--lang italian` or `--lang turkish`).

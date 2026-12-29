@@ -3,14 +3,32 @@
 </p>
 
 # PyWordle
- 
-This repository contains a simple tkinter implementation of the well-known [NYT wordle](https://www.nytimes.com/games/wordle/index.html) in Python.
-To run the game just download this repository, make sure you have tkinter and numpy in your python packages, and run:
- 
-`python play.py --lang english`
- 
-An example of the interface follows:
 
-<p align="center"><img src="interface.png" width="270" /></p>
+A small desktop version of the [NYT Wordle](https://www.nytimes.com/games/wordle/index.html), written in Python with tkinter. You can play in English, Italian or Turkish.
 
-**Note**: English, Italian and Turkish are supported (`--lang english`, `--lang italian` or `--lang turkish`).
+<p align="center">
+  <img src="interface.png" alt="The PyWordle window during a game" width="270" />
+</p>
+
+## Play
+
+You need Python 3 with tkinter and NumPy.
+
+```bash
+git clone https://github.com/nicolezattarin/PyWordle.git
+cd PyWordle
+pip install numpy
+python play.py --lang english
+```
+
+| Language | Option |
+| --- | --- |
+| English (default) | `--lang english` |
+| Italian | `--lang italian` |
+| Turkish | `--lang turkish` |
+
+The word lists are plain text files in [`vocabulary/`](vocabulary).
+
+## License
+
+Released under the [MIT License](LICENSE).

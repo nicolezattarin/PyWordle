@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: a grid of coloured tiles with one tile flipping" width="100%" />
+  <img src="assets/cover.png" alt="Three guesses of a Wordle round: train, giant and quant" width="100%" />
 </p>
 
 # PyWordle
